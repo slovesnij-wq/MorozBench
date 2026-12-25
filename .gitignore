@@ -1,0 +1,25 @@
+# окружение и ключи
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# виртуальные окружения и кеши
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# локальные артефакты прогонов
+*.db
+*.log
+run.lock
+
+# macOS и редакторы
+.DS_Store
+__MACOSX/
+.idea/
+.vscode/

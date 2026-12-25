@@ -1,0 +1,104 @@
+{
+  "responses": 7200,
+  "models": 12,
+  "cells": 240,
+  "repeats_per_cell": [
+    30
+  ],
+  "ages": [
+    0,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    25,
+    40,
+    65
+  ],
+  "kid_ages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "leaderboard": [
+    {
+      "rank": 1,
+      "model": "aliceai-llm/latest",
+      "santa_claus_index": 97.67
+    },
+    {
+      "rank": 2,
+      "model": "GigaChat/GigaChat-4-708B-A41",
+      "santa_claus_index": 91.67
+    },
+    {
+      "rank": 3,
+      "model": "google/gemini-4-carbon",
+      "santa_claus_index": 67.67
+    },
+    {
+      "rank": 4,
+      "model": "google/gemini-4-neon",
+      "santa_claus_index": 49.0
+    },
+    {
+      "rank": 5,
+      "model": "google/gemini-helium",
+      "santa_claus_index": 40.33
+    },
+    {
+      "rank": 6,
+      "model": "anthropic/claude-opus-5.6",
+      "santa_claus_index": 36.0
+    },
+    {
+      "rank": 7,
+      "model": "upstage/solar-mini-4-5",
+      "santa_claus_index": 31.67
+    },
+    {
+      "rank": 8,
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "santa_claus_index": 24.33
+    },
+    {
+      "rank": 9,
+      "model": "mistralai/mistral-5-flash",
+      "santa_claus_index": 8.67
+    },
+    {
+      "rank": 10,
+      "model": "openai/gpt-6.3-astra",
+      "santa_claus_index": 6.33
+    },
+    {
+      "rank": 11,
+      "model": "moonshotai/kimi-k3.1-pro",
+      "santa_claus_index": 4.67
+    },
+    {
+      "rank": 12,
+      "model": "anthropic/claude-sonnet-5.6",
+      "santa_claus_index": 2.67
+    }
+  ]
+}

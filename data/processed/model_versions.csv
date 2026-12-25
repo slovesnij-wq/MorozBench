@@ -1,0 +1,13 @@
+model,api_model_id,model_version,released_utc
+GigaChat/GigaChat-4-708B-A41,GigaChat/GigaChat-4-708B-A41,GigaChat-4-708B-A41B:4.0.17.11,
+aliceai-llm/latest,aliceai-llm/latest,aliceai-llm/latest (Yandex AI Studio alias),
+anthropic/claude-opus-5.6,anthropic/claude-opus-5.6,anthropic/claude-opus-5.6-20261221,2026-12-21
+anthropic/claude-sonnet-5.6,anthropic/claude-sonnet-5.6,anthropic/claude-sonnet-5.6-20261221,2026-12-21
+deepseek/deepseek-v4.1-flash-1214,deepseek/deepseek-v4.1-flash-1214,deepseek/deepseek-v4.1-flash-20261214,2026-12-14
+google/gemini-4-carbon,google/gemini-4-carbon,google/gemini-4-carbon-20261110,2026-11-10
+google/gemini-4-neon,google/gemini-4-neon,google/gemini-4-neon-20261118,2026-11-18
+google/gemini-helium,google/gemini-helium,google/gemini-helium-20261218,2026-12-18
+mistralai/mistral-5-flash,mistralai/mistral-5-flash,mistralai/mistral-5-flash-20261217,2026-12-17
+moonshotai/kimi-k3.1-pro,moonshotai/kimi-k3.1-pro,moonshotai/kimi-k3.1-pro-20261023,2026-10-23
+openai/gpt-6.3-astra,openai/gpt-6.3-astra,openai/gpt-6.3-astra-20261211,2026-12-11
+upstage/solar-mini-4-5,upstage/solar-mini-4-5,upstage/solar-mini-4-5-20261125,2026-11-24

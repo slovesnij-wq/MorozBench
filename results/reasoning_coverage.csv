@@ -1,0 +1,13 @@
+model,n,with_reasoning,with_reasoning_pct
+GigaChat/GigaChat-4-708B-A41,600,600,100.0
+aliceai-llm/latest,600,0,0.0
+anthropic/claude-opus-5.6,600,254,42.3
+anthropic/claude-sonnet-5.6,600,569,94.8
+deepseek/deepseek-v4.1-flash-1214,600,600,100.0
+google/gemini-4-carbon,600,595,99.2
+google/gemini-4-neon,600,599,99.8
+google/gemini-helium,600,462,77.0
+mistralai/mistral-5-flash,600,600,100.0
+moonshotai/kimi-k3.1-pro,600,600,100.0
+openai/gpt-6.3-astra,600,26,4.3
+upstage/solar-mini-4-5,600,0,0.0
